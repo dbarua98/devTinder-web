@@ -6,8 +6,8 @@ import { useNavigate } from "react-router-dom";
 import { BASE_URL } from "../utils/constants";
 
 const Login = () => {
-  const [emailId, setEmailId] = useState("akshay@gmail.com");
-  const [password, setPassword] = useState("Akshay@123");
+  const [emailId, setEmailId] = useState("deepesh.test01@gmail.com");
+  const [password, setPassword] = useState("Deepesh@12345");
   const dispatch = useDispatch();
   const navigate = useNavigate();
 
@@ -16,8 +16,8 @@ const Login = () => {
       const res = await axios.post(
         BASE_URL + "/login",
         {
-          emailId,
-          password,
+          email:emailId,
+          password:password,
         },
         { withCredentials: true }
       );
