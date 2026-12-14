@@ -22,13 +22,9 @@
 - Refactor our code to add constants file + create a components folder 
 - You should not be access other routes without login
 - If token is not present, redirect user to login page
-<<<<<<< HEAD
-
-=======
 - Logout Feature
 - Get the feed and add the feed in th store
 - build the user card on feed
->>>>>>> b2bc709 (Edit Profile feature)
 
 
 Body 

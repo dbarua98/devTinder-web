@@ -1,5 +1,6 @@
 import { configureStore } from "@reduxjs/toolkit";
 import userReducer from "./userSlice";
+import feedReducer from "./feedSlice";
 
 const stateLogger = (store) => (next) => (action) => {
   console.debug("[redux] action", action.type, action.payload);
@@ -12,6 +13,7 @@ const stateLogger = (store) => (next) => (action) => {
 const appStore = configureStore({
   reducer: {
     user: userReducer,
+    feed: feedReducer,
   },
   middleware: (getDefault) =>
     import.meta.env.DEV ? getDefault().concat(stateLogger) : getDefault(),
