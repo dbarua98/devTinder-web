@@ -26,13 +26,11 @@ const Feed = () => {
     };
 
     getFeed();
-  }, [feed, dispatch]);
+  }, []);
+  if (!feed) return;
 
-  if (!feed) return null; // still loading
-
-  if (feed.length === 0) {
-    return <p className="text-center my-10">No more profiles to show.</p>;
-  }
+  if (feed.length <= 0)
+    return <h1 className="flex justify-center my-10">No new users founds!</h1>;
 
   return (
     <div className="flex justify-center my-10">
